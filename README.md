@@ -1,6 +1,6 @@
 # Olá, eu sou o Wanderson 👋
 
-Me chamo Wanderson, comecei a estudar programação tem cerca de um ano, e nesse tempo surgiu o programa trilhas inova, que me ajudou bastante a aumenta meu conhecimente, e tmabem fpi de grande ajuda na parte financeira.
+Me chamo Wanderson, comecei a estudar programação tem cerca de um ano, e nesse tempo surgiu o programa trilhas inova, que me ajudou bastante a aumentar meu conhecimento e também foi de grande ajuda na parte financeira.
 
 ## Tecnologias
 
